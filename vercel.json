@@ -1,0 +1,14 @@
+{
+  "redirects": [
+    {
+      "source": "/calculator.html",
+      "destination": "/partners.html#earnings",
+      "permanent": true
+    },
+    {
+      "source": "/calculator",
+      "destination": "/partners.html#earnings",
+      "permanent": true
+    }
+  ]
+}
