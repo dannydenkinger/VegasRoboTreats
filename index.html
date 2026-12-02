@@ -123,6 +123,14 @@
         }
         @media (max-width: 767px) {
             #hero-carousel { height: 100vh; height: 100svh; }
+            /* Photo fills the lower part of the screen and fades softly into the dark top behind the title */
+            #hero-image-mobile {
+                position: absolute; left: 0; right: 0; bottom: 0; top: auto;
+                height: 80% !important;
+                -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,0) 0%, rgba(0,0,0,0.04) 8%, rgba(0,0,0,0.12) 16%, rgba(0,0,0,0.26) 24%, rgba(0,0,0,0.44) 32%, rgba(0,0,0,0.63) 40%, rgba(0,0,0,0.8) 48%, rgba(0,0,0,0.92) 56%, rgba(0,0,0,0.98) 62%, #000 68%);
+                mask-image: linear-gradient(to bottom, rgba(0,0,0,0) 0%, rgba(0,0,0,0.04) 8%, rgba(0,0,0,0.12) 16%, rgba(0,0,0,0.26) 24%, rgba(0,0,0,0.44) 32%, rgba(0,0,0,0.63) 40%, rgba(0,0,0,0.8) 48%, rgba(0,0,0,0.92) 56%, rgba(0,0,0,0.98) 62%, #000 68%);
+            }
+            #hero-cta-secondary { background: rgba(14,14,14,0.65); }
         }
         .carousel-indicator {
             transition: width 0.3s ease, background-color 0.3s ease;
@@ -197,8 +205,6 @@ Company
 <!-- Dynamic Background Image Layer -->
 <div class="absolute inset-0 z-0">
 <div class="absolute inset-0 bg-gradient-to-t md:bg-gradient-to-r from-surface/80 md:from-surface via-surface/20 md:via-surface/60 to-transparent z-10"></div>
-<!-- Mobile top shade so the title stays readable over the image -->
-<div class="md:hidden absolute inset-x-0 top-0 h-2/5 bg-gradient-to-b from-surface/90 via-surface/40 to-transparent z-10"></div>
 <!-- Desktop image (landscape) -->
 <img loading="lazy" class="hidden md:block w-full h-full object-cover object-center slide-content opacity-100" id="hero-image-desktop" src="photos/newcarousel1.png"/>
 <!-- Mobile image (portrait 9:16) -->
